@@ -1,0 +1,208 @@
+{
+  "rooms": [
+    {
+      "id": "101",
+      "type": "Tiêu chuẩn",
+      "status": "Sẵn sàng",
+      "price": "2,500,000",
+      "maxGuests": 2,
+      "view": "Thành phố"
+    },
+    {
+      "id": "102",
+      "type": "Cao cấp",
+      "status": "Đang phục vụ",
+      "price": "3,800,000",
+      "maxGuests": 3,
+      "view": "Biển"
+    },
+    {
+      "id": "103",
+      "type": "Thượng lưu",
+      "status": "Đang dọn",
+      "price": "8,500,000",
+      "maxGuests": 4,
+      "view": "Biển & Hồ Bơi"
+    },
+    {
+      "id": "104",
+      "type": "Tiêu chuẩn",
+      "status": "Sẵn sàng",
+      "price": "2,500,000",
+      "maxGuests": 2,
+      "view": "Nội khu"
+    },
+    {
+      "id": "201",
+      "type": "Cao cấp",
+      "status": "Sẵn sàng",
+      "price": "3,800,000",
+      "maxGuests": 3,
+      "view": "Biển"
+    },
+    {
+      "id": "205",
+      "type": "Tổng thống",
+      "status": "Đang dọn",
+      "price": "25,000,000",
+      "maxGuests": 6,
+      "view": "Toàn cảnh VIP"
+    }
+  ],
+  "guests": [
+    {
+      "id": "KH001",
+      "fullName": "Nguyễn Văn A",
+      "phonenumber": "0901234567",
+      "email": "a.nguyen@email.com",
+      "idCard": "079012345678"
+    },
+    {
+      "id": "KH002",
+      "fullName": "Trần Thị B",
+      "phonenumber": "0912345678",
+      "email": "b.tran@email.com",
+      "idCard": "079087654321"
+    }
+  ],
+  "employees": [
+    {
+      "id": "NV001",
+      "name": "Nguyễn Văn Tuấn",
+      "role": "Quản lý Khách sạn",
+      "department": "Ban Giám Đốc",
+      "phone": "0901 234 567",
+      "email": "tuan.nguyen@luxe.com",
+      "status": "active",
+      "avatar": "T"
+    },
+    {
+      "id": "NV002",
+      "name": "Trần Thị Mai",
+      "role": "Trưởng bộ phận Lễ tân",
+      "department": "Lễ tân",
+      "phone": "0912 345 678",
+      "email": "mai.tran@luxe.com",
+      "status": "active",
+      "avatar": "M"
+    },
+    {
+      "id": "NV003",
+      "name": "Lê Hoàng Nam",
+      "role": "Nhân viên Buồng phòng",
+      "department": "Buồng phòng",
+      "phone": "0987 654 321",
+      "email": "nam.le@luxe.com",
+      "status": "on_leave",
+      "avatar": "N"
+    },
+    {
+      "id": "NV004",
+      "name": "Phạm Thu Hà",
+      "role": "Nhân viên Kế toán",
+      "department": "Tài chính",
+      "phone": "0933 444 555",
+      "email": "ha.pham@luxe.com",
+      "status": "active",
+      "avatar": "H"
+    },
+    {
+      "id": "NV005",
+      "name": "Đinh Công Thành",
+      "role": "Bảo vệ ca đêm",
+      "department": "An ninh",
+      "phone": "0977 888 999",
+      "email": "thanh.dinh@luxe.com",
+      "status": "inactive",
+      "avatar": "T"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN-9021",
+      "type": "income",
+      "description": "Thanh toán phòng STD-102 (Nguyễn Văn A)",
+      "amount": 2500000,
+      "date": "18/04/2026",
+      "time": "14:30",
+      "status": "completed",
+      "paymentMethod": "Credit Card",
+      "user": "NV002",
+      "note": "Thanh toán toàn bộ"
+    },
+    {
+      "id": "TXN-9020",
+      "type": "expense",
+      "description": "Chi trả tiền điện tháng 3/2026",
+      "amount": 15300000,
+      "date": "18/04/2026",
+      "time": "09:15",
+      "status": "completed",
+      "paymentMethod": "Chuyển khoản",
+      "user": "NV004",
+      "note": "Chuyển EVN"
+    },
+    {
+      "id": "TXN-9019",
+      "type": "income",
+      "description": "Thanh toán phòng VIP-301, Dịch vụ Spa",
+      "amount": 6800000,
+      "date": "17/04/2026",
+      "time": "19:40",
+      "status": "completed",
+      "paymentMethod": "Cash",
+      "user": "NV002",
+      "note": "Khách lẻ"
+    },
+    {
+      "id": "TXN-9018",
+      "type": "expense",
+      "description": "Bảo trì thang máy tầng 2",
+      "amount": 1200000,
+      "date": "17/04/2026",
+      "time": "11:00",
+      "status": "completed",
+      "paymentMethod": "Chuyển khoản",
+      "user": "NV001",
+      "note": "Bảo trì định kỳ"
+    },
+    {
+      "id": "TXN-9017",
+      "type": "income",
+      "description": "Cọc giữ phòng DEL-205 (Trần Thị B)",
+      "amount": 1000000,
+      "date": "16/04/2026",
+      "time": "16:20",
+      "status": "pending",
+      "paymentMethod": "Credit Card",
+      "user": "NV002",
+      "note": "Đã nhận cọc"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "WEB-0002",
+      "guest": "Nguyễn Thành Nam",
+      "phone": "021043065",
+      "room": "102",
+      "checkIn": "2026-05-21",
+      "checkOut": "2026-05-28",
+      "status": "Đã xác nhận",
+      "description": "Đặt phòng từ trang người dùng",
+      "adminNote": "Đơn đặt phòng của bạn đã được duyệt."
+    },
+    {
+      "id": "WEB-0001",
+      "guest": "Admin System",
+      "phone": "0123456789",
+      "room": "103",
+      "checkIn": "2026-05-16",
+      "checkOut": "2026-05-30",
+      "status": "Từ chối",
+      "description": "Đặt phòng từ trang người dùng",
+      "adminNote": "Đơn đặt phòng của bạn đã bị từ chối."
+    }
+  ],
+  "invoices": [],
+  "requests": []
+}
